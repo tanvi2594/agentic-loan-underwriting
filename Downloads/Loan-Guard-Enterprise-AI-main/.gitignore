@@ -1,0 +1,80 @@
+```gitignore
+# ==============================
+# Secrets and environment files
+# ==============================
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# ==============================
+# Python virtual environments
+# ==============================
+venv/
+.venv/
+env/
+
+# ==============================
+# Python cache and compiled files
+# ==============================
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ==============================
+# Jupyter
+# ==============================
+.ipynb_checkpoints/
+
+# ==============================
+# ML artifacts and generated data
+# ==============================
+*.db
+*.sqlite
+*.sqlite3
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.pkl
+*.pickle
+*.joblib
+
+# ==============================
+# Generated indexes and caches
+# ==============================
+data/faiss_index/
+.cache/
+cache/
+chroma_db/
+vector_store/
+
+# ==============================
+# Logs and runtime files
+# ==============================
+*.log
+build.log
+logs/
+
+# ==============================
+# Streamlit
+# ==============================
+.streamlit/secrets.toml
+
+# ==============================
+# Build and distribution files
+# ==============================
+build/
+dist/
+*.egg-info/
+
+# ==============================
+# OS and editor files
+# ==============================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
