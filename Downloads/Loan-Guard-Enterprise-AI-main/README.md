@@ -335,6 +335,3 @@ While LoanGuard demonstrates a production-style architecture, the current implem
 - Async document verification queue for high application volume
 
 ---
-
-**Author:** Pendyala Raj Kiran Reddy
-[LinkedIn](https://www.linkedin.com/in/raj-kiran-reddy-b248173a6) · [GitHub](https://github.com/rajkiran-ds)
